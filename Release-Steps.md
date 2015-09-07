@@ -3,6 +3,8 @@ This page outlines the steps for creating a new release. This assumes:
 
 * The latest build on master is passing on [Travis CI](https://travis-ci.org/neverendingqs/pyiterable)
 
+# Creating a Release
+
 ## setup.py
 
 Update [setup.py](https://github.com/neverendingqs/pyiterable/blob/master/setup.py) to the latest semantic version (e.g. `version='0.1.0',`)
@@ -28,3 +30,9 @@ Run the following (based on [Packaging your Project](https://python-packaging-us
 * `python setup.py sdist`
 * `python setup.py bdist_wheel`
 * `twine upload dist/* -r pypi` or `twine upload dist/* -r pypitest` (based on `./pypirc` contents)
+
+# Notes
+
+## Removing a tag from remote
+
+If you made a mistake with tagging, run [git push --delete origin tagname](http://stackoverflow.com/questions/5480258/how-to-delete-a-remote-git-tag) to remove the tag from remote.
