@@ -14,6 +14,7 @@ Documentation updates include:
 The Github-related work includes:
 
 * Create a new tag for the release; example: `git tag -m "v0.1.0" v0.1.0 d15801747226e1b76f420b66d309d94c3348affa`
+* Push the tags to the repo: `git push origin v0.1.0`
 * Draft a new release at the [releases page](https://github.com/neverendingqs/pyiterable/releases), and include a link to the [release notes](http://pyiterable.readthedocs.org/en/latest/#release)
 
 ## PyPI
