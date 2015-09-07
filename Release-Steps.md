@@ -1,0 +1,25 @@
+# Introduction
+This page outlines the steps for creating a new release. This assumes:
+
+* The latest build on master is passing on [Travis CI](https://travis-ci.org/neverendingqs/pyiterable)
+
+## Read the Docs
+Note: all features are not considered complete unless the code docs are completed!
+
+Documentation updates include:
+
+* Update the [release notes](http://pyiterable.readthedocs.org/en/latest/#release)
+
+## Github
+The Github-related work includes:
+
+* Create a new tag for the release; example: `git tag -m "v0.1.0" v0.1.0 d15801747226e1b76f420b66d309d94c3348affa`
+* Draft a new release at the [releases page](https://github.com/neverendingqs/pyiterable/releases), and include a link to the [release notes](http://pyiterable.readthedocs.org/en/latest/#release)
+
+## PyPI
+
+Run the following (based on [Packaging your Project](https://python-packaging-user-guide.readthedocs.org/en/latest/distributing.html#packaging-your-project)):
+
+* `python setup.py sdist`
+* `python setup.py bdist_wheel`
+* `twine upload dist/* -r pypi` or `twine upload dist/* -r pypitest` (based on `./pypirc` contents)
