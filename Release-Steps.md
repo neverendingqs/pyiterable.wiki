@@ -3,6 +3,10 @@ This page outlines the steps for creating a new release. This assumes:
 
 * The latest build on master is passing on [Travis CI](https://travis-ci.org/neverendingqs/pyiterable)
 
+## setup.py
+
+Update [setup.py](https://github.com/neverendingqs/pyiterable/blob/master/setup.py) to the latest semantic version (e.g. `version='0.1.0',`)
+
 ## Read the Docs
 Note: all features are not considered complete unless the code docs are completed!
 
