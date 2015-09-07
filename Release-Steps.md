@@ -36,3 +36,6 @@ Run the following (based on [Packaging your Project](https://python-packaging-us
 ## Removing a tag from remote
 
 If you made a mistake with tagging, run [git push --delete origin tagname](http://stackoverflow.com/questions/5480258/how-to-delete-a-remote-git-tag) to remove the tag from remote.
+
+## Installing from the test PyPI server
+This is useful if you want to upload it to the test server to test it out first. Run `pip install -i https://testpypi.python.org/pypi pyiterable`
