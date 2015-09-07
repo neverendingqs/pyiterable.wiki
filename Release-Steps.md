@@ -33,6 +33,12 @@ Run the following (based on [Packaging your Project](https://python-packaging-us
 
 # Notes
 
+## Useful Links
+
+* [Packaging and Distributing Projects](https://python-packaging-user-guide.readthedocs.org/en/latest/distributing.html)
+* [Semantic Versioning 2.0.0](http://semver.org/)
+* [Test PyPI Server](https://wiki.python.org/moin/TestPyPI)
+
 ## Removing a tag from remote
 
 If you made a mistake with tagging, run [git push --delete origin tagname](http://stackoverflow.com/questions/5480258/how-to-delete-a-remote-git-tag) to remove the tag from remote.
