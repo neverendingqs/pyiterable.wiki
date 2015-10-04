@@ -16,13 +16,6 @@ Documentation updates include:
 
 * Update the [release notes](http://pyiterable.readthedocs.org/en/latest/#release)
 
-## Github
-The Github-related work includes:
-
-* Create a new tag for the release; example: `git tag -m "v0.1.0" v0.1.0 d15801747226e1b76f420b66d309d94c3348affa`
-* Push the tags to the repo: `git push origin v0.1.0`
-* Draft a new release at the [releases page](https://github.com/neverendingqs/pyiterable/releases), and include a link to the [release notes](http://pyiterable.readthedocs.org/en/latest/#release). Releases should be named after the semantic version number (e.g. `0.1.0`).
-
 ## PyPI
 
 Run the following (based on [Packaging your Project](https://python-packaging-user-guide.readthedocs.org/en/latest/distributing.html#packaging-your-project)):
@@ -30,6 +23,13 @@ Run the following (based on [Packaging your Project](https://python-packaging-us
 * `python setup.py sdist`
 * `python setup.py bdist_wheel`
 * `twine upload dist/* -r pypi` or `twine upload dist/* -r pypitest` (based on `./pypirc` contents)
+
+## Github
+The Github-related work includes:
+
+* Create a new tag for the release; example: `git tag -m "v0.1.0" v0.1.0 d15801747226e1b76f420b66d309d94c3348affa`
+* Push the tags to the repo: `git push origin v0.1.0`
+* Draft a new release at the [releases page](https://github.com/neverendingqs/pyiterable/releases), and include a link to the [release notes](http://pyiterable.readthedocs.org/en/latest/#release). Releases should be named after the semantic version number (e.g. `0.1.0`).
 
 # Notes
 
